@@ -29,7 +29,7 @@ Described in general terms, because the systems belong to my employer.
 | [one-time-key-escrow](https://github.com/John-Donnelly/one-time-key-escrow) | A key that can be claimed exactly once. The write that releases the key also destroys it, and a test proves that eight simultaneous claims produce one winner. |
 | [ecsie-architecture](https://github.com/John-Donnelly/ecsie-architecture) | Design record and benchmark harness for my sparse Mixture-of-Experts inference runtime. A 35B-parameter model runs in 8 GB of VRAM at 22–35 tokens/sec, with raw logs published. |
 | [Instill](https://instill.jadapps.app) | Pre-release. Linux packages are installed in isolated virtual machines, and the observed behaviour is published as signed evidence. |
-| [Inklet](https://github.com/JAD-Apps/Inklet) | A native Windows text editor with a piece-tree engine over memory-mapped files, so large files stay responsive. |
+| [Inklet](https://github.com/JAD-Apps/Inklet) | A native Windows text editor with a piece-tree engine over memory-mapped files. Measured on a 10 GB, 113-million-line file with sub-millisecond median typing latency. |
 
 ## Also
 
